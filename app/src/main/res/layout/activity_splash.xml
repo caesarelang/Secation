@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background">
+
+    <!-- Particles Background -->
+    <LinearLayout
+        android:id="@+id/particles_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical" />
+
+    <!-- Glow Effect -->
+    <View
+        android:id="@+id/glow_effect"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/glow_effect" />
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Gyroscope Icon Container -->
+        <RelativeLayout
+            android:id="@+id/gyroscope_container"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_marginBottom="30dp">
+
+            <!-- Outer Ring -->
+            <View
+                android:id="@+id/ring_outer"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_centerInParent="true"
+                android:background="@drawable/ring_outer" />
+
+            <!-- Middle Ring -->
+            <View
+                android:id="@+id/ring_middle"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_centerInParent="true"
+                android:background="@drawable/ring_middle" />
+
+            <!-- Inner Ring -->
+            <View
+                android:id="@+id/ring_inner"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerInParent="true"
+                android:background="@drawable/ring_inner" />
+
+            <!-- Center Dot -->
+            <View
+                android:id="@+id/center_dot"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_centerInParent="true"
+                android:background="@drawable/center_dot" />
+
+        </RelativeLayout>
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/app_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SECATION"
+            android:textSize="48sp"
+            android:textStyle="bold"
+            android:textColor="#ffffff"
+            android:gravity="center"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="10dp"
+            android:alpha="0" />
+
+        <!-- App Subtitle -->
+        <TextView
+            android:id="@+id/app_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sevetion Calibration Mobile"
+            android:textSize="19sp"
+            android:textColor="#CCFFFFFF"
+            android:gravity="center"
+            android:layout_marginBottom="40dp"
+            android:alpha="0" />
+
+        <!-- Loading Container -->
+        <LinearLayout
+            android:id="@+id/loading_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="50dp"
+            android:alpha="0">
+
+            <!-- Loading Text -->
+            <TextView
+                android:id="@+id/loading_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Initializing sensors..."
+                android:textSize="16sp"
+                android:textColor="#B3FFFFFF"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Loading Bar Container -->
+            <RelativeLayout
+                android:layout_width="200dp"
+                android:layout_height="4dp"
+                android:background="@drawable/loading_bar_bg">
+
+                <View
+                    android:id="@+id/loading_progress"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/loading_progress" />
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Version Info -->
+    <TextView
+        android:id="@+id/version_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="© 2025 Secation Mobile v1.0"
+        android:textSize="14sp"
+        android:textColor="#80FFFFFF"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="30dp"
+        android:alpha="0" />
+
+</RelativeLayout>

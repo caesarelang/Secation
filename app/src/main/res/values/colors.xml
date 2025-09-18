@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Primary Colors -->
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="accent_purple">#9C27B0</color>
+    <color name="accent_orange">#FF5722</color>
+    <color name="accent_green">#4CAF50</color>
+
+    <!-- Background Colors -->
+    <color name="bg_gradient_start">#1A237E</color>
+    <color name="bg_gradient_middle">#283593</color>
+    <color name="bg_gradient_end">#3F51B5</color>
+
+    <!-- Card Colors -->
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_shadow">#E0E0E0</color>
+
+    <!-- Axis Colors -->
+    <color name="axis_x">#F44336</color>
+    <color name="axis_y">#4CAF50</color>
+    <color name="axis_z">#2196F3</color>
+
+    <!-- Status Colors -->
+    <color name="status_bg">#F8F9FA</color>
+    <color name="status_border">#E9ECEF</color>
+
+    <!-- Button Colors -->
+    <color name="btn_calibrate_start">#9C27B0</color>
+    <color name="btn_calibrate_end">#673AB7</color>
+    <color name="btn_reset_start">#F44336</color>
+    <color name="btn_reset_end">#D32F2F</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_white">#FFFFFF</color>
+</resources>
